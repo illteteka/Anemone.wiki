@@ -7,6 +7,7 @@ If cache is true, Anemone will rasterize the model and draw the rasterization in
 
 # polygon.draw(model, force)
 model (string) - model to draw
+
 force (boolean) - force draw the model as a vector despite being cached
 
 # polygon.width(model)
