@@ -5,6 +5,8 @@ cache (boolean)
 
 If cache is true, Anemone will rasterize the model and draw the rasterization instead of the vector version.
 
+returns (string) - the internal name of the model used by Anemone
+
 # polygon.draw(model, force)
 model (string) - model to draw
 
