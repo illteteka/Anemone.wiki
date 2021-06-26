@@ -1,6 +1,3 @@
-# Importing a new model
-new_model_name = polygon.new(path_to_soda)
-
 # polygon.new(path_to_soda, cache)
 path_to_soda (string)
 
