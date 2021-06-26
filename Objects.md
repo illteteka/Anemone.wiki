@@ -23,6 +23,8 @@ object_new - (string) the name of the function used to instantiate a new instanc
 
 object_model - (string) the model to use when drawing this object in the editor (use what was returned by polygon.new)
 
+(ex: "apple" for a model named "apple.soda")
+
 # Object.new
 The function used to instantiate a new instance of this object
 
